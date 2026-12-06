@@ -5,20 +5,19 @@ class Personagem():
         self.poder = poder
         self.vida = vida
 
+    def __str__(self):
+        return f" Nome: {self.nome}\n Classe: {self.classe}\n Quantidade de poder inicial: {self.poder}\n Quantidade de vida incial: {self.vida}"
+
     def receber_dano(self, dano):
         self.vida -= dano
-        return self.vida
+        vida = max(0, self.vida)
+        return vida
 
     def treinar(self, treino):
         self.poder += treino
         return self.poder
 
     def atacar(self, alvo):
-        alvo.receber_dano(self.poder)
+        return alvo.receber_dano(self.poder)
 
-mago = Personagem("Alfredo", "Mago", 12_000, 3_000)
-print(mago.receber_dano(4000))
-
-guerreiro = Personagem("Daniel", "Guerreiro", 30_000, 6_000)
-guerreiro.atacar(mago)
 
