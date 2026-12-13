@@ -7,6 +7,7 @@ if __name__ == "__main__":
 
     print(mago)
     print(guerreiro)
+    guerreiro.adicionar_poder("Espadada Giratória", 0.5)
 
     print(guerreiro.atacar(mago))
     print(mago)
