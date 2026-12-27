@@ -25,12 +25,12 @@ class Personagem():
 
     def adicionar_poder(self, nome_poder, porcentagem):
         if porcentagem <= 0 or porcentagem >= 1:
-            return "Impossivel adicionar essa habilidade"
+            return "Impossivel adicionar essa habilidade\n"
         else:
             if nome_poder in self.habilidades:
-                print("Habilidade já existente, porcentagem mudada")
+                print("Habilidade já existente, porcentagem mudada\n")
             else:
-                print("Habilidade adicionada")
+                print("Habilidade adicionada\n")
         self.habilidades[nome_poder] = porcentagem
 
 class Guerreiro(Personagem):
